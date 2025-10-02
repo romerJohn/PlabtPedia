@@ -1,0 +1,44 @@
+<section>
+  <form action="#" method="POST">
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <div class="form-group">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="juandelacruz@gmail.com" required />
+      </div>
+    </fieldset>
+    
+    <fieldset>
+      <legend>Reason for Contact</legend>
+      <div class="form-group">
+        <label><input type="radio" name="reason" value="inquiry" required /> General Inquiry</label><br />
+        <label><input type="radio" name="reason" value="suggestion" /> Suggestion</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Message:</legend>
+
+      <div class="form-group">
+        <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label style="font-weight: normal;">
+          <input type="checkbox" name="consent" required />
+          I allow this website to store my submission so they can respond to my inquiry. <span style="color: red">*</span>
+        </label>
+      </div>
+    </fieldset>
+
+    <div class="form-group">
+      <button type="submit">Send Message</button>
+    </div>
+  </form>
+</section>
